@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>銀髮俱樂先修班 12/5 活動報名</title>
+<style>
+  :root{
+    --main:#7a5ea8; --main-d:#5a4384; --accent:#4f8a4a;
+    --bg:#f5f2f8; --card:#fff; --text:#2b2b2b; --muted:#666; --line:#ddd3e8;
+    --soft:#f1ecf8;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+    font-size:19px;line-height:1.7}
+  .wrap{max-width:640px;margin:0 auto;padding:16px}
+  header{background:linear-gradient(135deg,var(--main),var(--main-d));color:#fff;
+    border-radius:16px;padding:24px 20px;text-align:center}
+  header .tag{display:inline-block;background:rgba(255,255,255,.2);border-radius:20px;
+    padding:2px 14px;font-size:16px;margin-bottom:8px}
+  header h1{margin:0 0 6px;font-size:30px;letter-spacing:2px}
+  header p{margin:0;opacity:.95}
+  .emoji{font-size:40px}
+  .card{background:var(--card);border-radius:16px;padding:20px;margin-top:16px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06)}
+  .card h2{margin:0 0 12px;font-size:22px;color:var(--main-d);
+    border-left:5px solid var(--accent);padding-left:10px}
+  .info dt{font-weight:700;color:var(--main-d);margin-top:10px}
+  .info dd{margin:2px 0 0}
+  ul.fee{margin:0;padding-left:22px}
+  ul.fee li{margin:6px 0}
+  .ps{background:var(--soft);border-radius:10px;padding:10px 14px;margin-top:12px}
+  label.f{display:block;font-weight:700;margin:16px 0 6px}
+  .req{color:#c0392b}
+  input[type=text],input[type=tel],textarea{width:100%;font-size:20px;padding:12px 14px;
+    border:2px solid var(--line);border-radius:10px;font-family:inherit}
+  input:focus,textarea:focus{outline:none;border-color:var(--main)}
+  .opt{display:flex;align-items:center;gap:10px;padding:12px 14px;margin:8px 0;
+    border:2px solid var(--line);border-radius:10px;cursor:pointer}
+  .opt input{width:24px;height:24px;flex:none;accent-color:var(--main)}
+  .opt:has(input:checked){border-color:var(--main);background:var(--soft)}
+  button{width:100%;margin-top:22px;padding:16px;font-size:22px;font-weight:700;
+    color:#fff;background:var(--main);border:0;border-radius:12px;cursor:pointer}
+  button:disabled{opacity:.6;cursor:wait}
+  .err{color:#c0392b;font-size:16px;margin-top:4px;display:none}
+  .done{text-align:center;display:none}
+  .done .emoji{font-size:64px}
+  #companionBox{display:none}
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;
+    align-items:center;justify-content:center;padding:16px;z-index:10}
+  .modal.show{display:flex}
+  .modal .box{background:#fff;border-radius:16px;padding:28px 22px;max-width:420px;width:100%;
+    text-align:center;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+  .modal .emoji{font-size:64px}
+  .modal h3{margin:4px 0 10px;font-size:26px;color:var(--main-d)}
+  .modal button{background:var(--accent);margin-top:18px}
+  footer{text-align:center;color:var(--muted);font-size:15px;margin:20px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="emoji">💜🌿</div>
+    <div class="tag">銀髮俱樂先修班</div>
+    <h1>與花草相遇</h1>
+    <p>療癒香包手作與花茶午茶時光</p>
+  </header>
+
+  <section class="card">
+    <h2>活動資訊</h2>
+    <dl class="info">
+      <dt>課程主題</dt>
+      <dd>薰衣草、艾草香包製作<br>💜 薰衣草：舒眠　🌿 艾草：保護磁場</dd>
+      <dt>活動時間</dt>
+      <dd>115 年 12 月 5 日（六）下午 2:30 – 4:00</dd>
+      <dt>活動地點</dt>
+      <dd>3F 媽媽教室</dd>
+      <dt>參加對象</dt>
+      <dd>65 歲以上長者或身心障礙手冊領用者</dd>
+      <dt>報名方式</dt>
+      <dd>本頁線上報名，或至一樓大廳櫃檯報名</dd>
+    </dl>
+  </section>
+
+  <section class="card">
+    <h2>材料費說明</h2>
+    <ul class="fee">
+      <li>每組長者與陪伴者共用一份材料（免費）</li>
+      <li>陪伴者滿 65 歲，一樣有一份免費課程材料</li>
+      <li>陪伴者未滿 65 歲想獨立製作一份，需自費材料費</li>
+      <li>未符合資格想參加的住戶，自費材料費一樣可以參與</li>
+      <li>預估材料費 <b>$100</b>（多退少補）</li>
+    </ul>
+    <div class="ps">☕ 下午茶點心，陪伴者無需另行付費喔！</div>
+  </section>
+
+  <section class="card" id="formCard">
+    <h2>我要報名</h2>
+    <form id="signupForm" novalidate>
+      <label class="f" for="name">姓名 <span class="req">*</span></label>
+      <input type="text" id="name" autocomplete="name">
+      <div class="err" id="errName">請填寫姓名</div>
+
+      <label class="f" for="phone">聯絡電話 <span class="req">*</span></label>
+      <input type="tel" id="phone" inputmode="tel" placeholder="例：0912345678">
+      <div class="err" id="errPhone">請填寫正確的電話號碼</div>
+
+      <label class="f">參加身分 <span class="req">*</span></label>
+      <label class="opt"><input type="radio" name="identity" value="65歲以上長者">65 歲以上長者（免費）</label>
+      <label class="opt"><input type="radio" name="identity" value="身心障礙手冊領用者">身心障礙手冊領用者（免費）</label>
+      <label class="opt"><input type="radio" name="identity" value="自費住戶">自費住戶（預估 $100，多退少補）</label>
+      <div class="err" id="errId">請選擇參加身分</div>
+
+      <label class="f">是否有陪伴者一同參加？</label>
+      <label class="opt"><input type="radio" name="companion" value="否" checked>否</label>
+      <label class="opt"><input type="radio" name="companion" value="是，共用一份材料">是，共用一份材料</label>
+      <label class="opt"><input type="radio" name="companion" value="是，陪伴者滿65歲-各一份免費">是，陪伴者滿 65 歲（各一份免費）</label>
+      <label class="opt"><input type="radio" name="companion" value="是，陪伴者未滿65歲-自費獨立一份">是，陪伴者未滿 65 歲，自費獨立一份</label>
+
+      <div id="companionBox">
+        <label class="f" for="companionName">陪伴者姓名 <span class="req">*</span></label>
+        <input type="text" id="companionName">
+        <div class="err" id="errCName">請填寫陪伴者姓名</div>
+      </div>
+
+      <label class="f" for="note">備註</label>
+      <textarea id="note" rows="3"></textarea>
+
+      <button type="submit" id="submitBtn">送出報名</button>
+    </form>
+  </section>
+
+  <section class="card done" id="doneCard">
+    <div class="emoji">🌸</div>
+    <h2 style="border:0;padding:0">報名已送出！</h2>
+    <p>謝謝您的報名，工作人員將與您電話確認。<br>12/5 下午 2:30，3F 媽媽教室見！</p>
+  </section>
+
+  <footer>歡迎大家帶著長輩踴躍參與 😊❤️<br>如有疑問請洽一樓大廳櫃檯</footer>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="box">
+    <div class="emoji">🌸</div>
+    <h3 id="modalTitle">報名已送出！</h3>
+    <p>謝謝您的報名，工作人員將與您電話確認。<br>12/5 下午 2:30，3F 媽媽教室見！</p>
+    <button type="button" id="modalOk">好的</button>
+  </div>
+</div>
+
+<!-- 用於接收 Google Form 回應，避免頁面跳轉 -->
+<iframe name="gf_sink" id="gf_sink" style="display:none"></iframe>
+
+<script>
+/* ===== Google Form 設定（請替換成你的表單資訊）===== */
+const GOOGLE_FORM = {
+  formId: "YOUR_FORM_ID",
+  entries: {
+    name:          "entry.1111111111",
+    phone:         "entry.2222222222",
+    identity:      "entry.3333333333",
+    companion:     "entry.4444444444",
+    companionName: "entry.5555555555",
+    note:          "entry.6666666666"
+  }
+};
+/* ================================================== */
+
+const $ = id => document.getElementById(id);
+const val = n => (document.querySelector(`input[name="${n}"]:checked`)||{}).value || "";
+
+document.querySelectorAll('input[name="companion"]').forEach(r =>
+  r.addEventListener('change', () => {
+    $('companionBox').style.display = val('companion') !== '否' ? 'block' : 'none';
+  })
+);
+
+$('signupForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const hasC = val('companion') !== '否';
+  const data = {
+    name: $('name').value.trim(),
+    phone: $('phone').value.trim(),
+    identity: val('identity'),
+    companion: val('companion'),
+    companionName: hasC ? $('companionName').value.trim() : "",
+    note: $('note').value.trim()
+  };
+
+  let ok = true;
+  const show = (id, bad) => { $(id).style.display = bad ? 'block' : 'none'; if (bad) ok = false; };
+  show('errName', !data.name);
+  show('errPhone', !/^[0-9\-\s()+]{8,15}$/.test(data.phone));
+  show('errId', !data.identity);
+  show('errCName', hasC && !data.companionName);
+  if (!ok) return;
+
+  $('submitBtn').disabled = true;
+  $('submitBtn').textContent = '送出中…';
+
+  // 以隱藏表單 POST 到 Google Form（不受 CORS 限制）
+  const f = document.createElement('form');
+  f.method = 'POST';
+  f.target = 'gf_sink';
+  f.action = `https://docs.google.com/forms/d/e/${GOOGLE_FORM.formId}/formResponse`;
+  for (const k in GOOGLE_FORM.entries) {
+    const i = document.createElement('input');
+    i.type = 'hidden';
+    i.name = GOOGLE_FORM.entries[k];
+    i.value = data[k];
+    f.appendChild(i);
+  }
+  document.body.appendChild(f);
+  f.submit();
+
+  setTimeout(() => {
+    $('formCard').style.display = 'none';
+    $('doneCard').style.display = 'block';
+    $('modal').classList.add('show');
+    $('modalOk').focus();
+  }, 800);
+});
+
+$('modalOk').addEventListener('click', () => {
+  $('modal').classList.remove('show');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+</script>
+</body>
+</html>
