@@ -52,7 +52,6 @@
   .err{color:var(--red);font-size:16px;margin-top:4px;display:none}
   .done{text-align:center;display:none}
   .done .emoji{font-size:64px}
-  #person2Box{display:none}
   .modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;
     align-items:center;justify-content:center;padding:16px;z-index:10}
   .modal.show{display:flex}
@@ -128,12 +127,6 @@
       <label class="opt"><input type="radio" name="count" value="1位" checked>1 位</label>
       <label class="opt"><input type="radio" name="count" value="2位">2 位</label>
 
-      <div id="person2Box">
-        <label class="f" for="name2">第 2 位參加者姓名 <span class="req">*</span></label>
-        <input type="text" id="name2">
-        <div class="err" id="errName2">請填寫第 2 位參加者姓名</div>
-      </div>
-
       <label class="f" for="dish">預計準備的佳餚 <span class="req">*</span> <span class="hint">（例：炸雞、水果、自製滷味）</span></label>
       <input type="text" id="dish">
       <div class="err" id="errDish">請填寫預計準備的佳餚</div>
@@ -179,7 +172,6 @@ const GOOGLE_FORM = {
     name:    "entry.639472930",
     phone:   "entry.2020283564",
     count:   "entry.1570533052",
-    name2:   "entry.2132733833",
     dish:    "entry.1254824965",
     sponsor: "entry.395887687",
     note:    "entry.1583665284"
@@ -190,21 +182,13 @@ const GOOGLE_FORM = {
 const $ = id => document.getElementById(id);
 const val = n => (document.querySelector(`input[name="${n}"]:checked`)||{}).value || "";
 
-document.querySelectorAll('input[name="count"]').forEach(r =>
-  r.addEventListener('change', () => {
-    $('person2Box').style.display = val('count') === '2位' ? 'block' : 'none';
-  })
-);
-
 $('signupForm').addEventListener('submit', e => {
   e.preventDefault();
-  const two = val('count') === '2位';
   const data = {
     unit: $('unit').value.trim(),
     name: $('name').value.trim(),
     phone: $('phone').value.trim(),
     count: val('count'),
-    name2: two ? $('name2').value.trim() : "",
     dish: $('dish').value.trim(),
     sponsor: val('sponsor'),
     note: $('note').value.trim()
@@ -215,7 +199,6 @@ $('signupForm').addEventListener('submit', e => {
   show('errUnit', !data.unit);
   show('errName', !data.name);
   show('errPhone', !/^[0-9\-\s()+]{8,15}$/.test(data.phone));
-  show('errName2', two && !data.name2);
   show('errDish', !data.dish);
   if (!ok) return;
 
