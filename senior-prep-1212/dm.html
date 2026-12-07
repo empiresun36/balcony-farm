@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>冬日森林系 宣傳DM</title>
+<style>
+  @page{size:A4 portrait;margin:0}
+  :root{
+    --main:#356b40; --main-d:#1f4426; --accent:#b8292f; --soft:#eaf3eb; --cream:#fdfcf7;
+    --text:#2b2b2b; --muted:#5f5a66;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{background:#e9e4ef;color:var(--text);
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+    -webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .toolbar{text-align:center;padding:14px 16px}
+  .toolbar button{font-size:18px;padding:10px 26px;border:0;border-radius:10px;
+    background:var(--main);color:#fff;cursor:pointer;font-family:inherit}
+  .toolbar p{margin:8px 0 0;color:var(--muted);font-size:14px}
+
+  .sheet{width:210mm;height:297mm;margin:0 auto 24px;background:var(--cream);
+    position:relative;overflow:hidden;display:flex;flex-direction:column;
+    box-shadow:0 4px 20px rgba(0,0,0,.15)}
+  .hero{background:linear-gradient(150deg,#4f8a58 0%,var(--main) 45%,var(--main-d) 100%);
+    color:#fff;text-align:center;padding:8mm 14mm 7mm;position:relative}
+  .hero .tag{display:inline-block;border:1.5px solid rgba(255,255,255,.7);border-radius:30px;
+    padding:1.5mm 7mm;font-size:16pt;letter-spacing:3px}
+  .hero h1{margin:3.5mm 0 1.5mm;font-size:48pt;letter-spacing:8px;line-height:1.15}
+  .hero .sub{font-size:20pt;letter-spacing:2px;opacity:.95}
+  .hero .deco{font-size:28pt;margin-bottom:2mm}
+
+  .body{flex:1;padding:5mm 14mm 0;display:flex;flex-direction:column;gap:4mm}
+  .topic{text-align:center;background:var(--soft);border-radius:5mm;padding:3mm 6mm}
+  .topic .k{font-size:14pt;color:var(--main-d);font-weight:700;letter-spacing:2px}
+  .topic .v{font-size:22pt;font-weight:700;margin:1mm 0}
+  .topic .h{font-size:15pt;color:var(--muted)}
+
+  .row{display:flex;gap:7mm;align-items:stretch}
+  .info{flex:1;display:flex;flex-direction:column;gap:3.5mm}
+  .item{display:flex;gap:4mm;align-items:baseline}
+  .item .k{flex:none;background:var(--main);color:#fff;border-radius:2mm;
+    padding:.8mm 3mm;font-size:13pt;font-weight:700;letter-spacing:1px}
+  .item .v{font-size:17pt;font-weight:700;line-height:1.35}
+  .item .v small{display:block;font-size:12.5pt;font-weight:400;color:var(--muted)}
+
+  .qr{flex:none;width:62mm;border:2.5px dashed var(--main);border-radius:5mm;background:#fff;
+    padding:4mm;text-align:center;display:flex;flex-direction:column;align-items:center}
+  .qr .t{font-size:16pt;font-weight:700;color:var(--main-d);letter-spacing:2px}
+  .qr img{width:44mm;height:44mm;display:block;margin:2mm 0}
+  .qr .s{font-size:11.5pt;color:var(--muted);line-height:1.4}
+
+  .fee{border-top:2px solid #d3e0d4;padding-top:4mm}
+  .fee h2{margin:0 0 2.5mm;font-size:16pt;color:var(--main-d)}
+  .fee ul{margin:0;padding-left:6mm;font-size:13.5pt;line-height:1.6}
+  .fee b{color:var(--main-d)}
+  .tea{margin-top:3mm;background:#fdf0ef;color:#8c1d22;border-radius:3mm;
+    padding:2.5mm 5mm;font-size:14pt;font-weight:700}
+
+  .foot{text-align:center;padding:5mm 14mm 8mm;font-size:18pt;font-weight:700;color:var(--main-d)}
+
+  @media print{
+    body{background:none}
+    .toolbar{display:none}
+    .sheet{margin:0;box-shadow:none}
+  }
+  @media screen and (max-width:820px){
+    .sheet{zoom:calc(100vw / 820px)}
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <button onclick="window.print()">🖨️ 列印 / 存成 PDF</button>
+  <p>列印時紙張選 A4、邊界選「無」，並勾選「背景圖形」</p>
+</div>
+
+<div class="sheet">
+  <section class="hero">
+    <div class="deco">🌲🎄🌿</div>
+    <div class="tag">銀髮俱樂先修班</div>
+    <h1>冬日森林系</h1>
+    <div class="sub">聖誕花圈 DIY・Merry Christmas 🎅</div>
+  </section>
+
+  <section class="body">
+    <div class="topic">
+      <div class="k">課程主題</div>
+      <div class="v">親手做聖誕花圈 🎄</div>
+      <div class="h">在感恩的季節，為家裡添一點綠意與溫度<br>獨一無二的手作，讓家有了溫度</div>
+    </div>
+
+    <div class="row">
+      <div class="info">
+        <div class="item"><span class="k">時間</span>
+          <span class="v">115/12/12（六）<br>下午 2:30 – 4:00</span></div>
+        <div class="item"><span class="k">地點</span>
+          <span class="v">3F 媽媽教室</span></div>
+        <div class="item"><span class="k">對象</span>
+          <span class="v">65 歲以上長者<br>身心障礙手冊領用者</span></div>
+        <div class="item"><span class="k">報名</span>
+          <span class="v">掃描右方 QR Code 線上報名<small>或至一樓大廳櫃檯報名</small></span></div>
+      </div>
+
+      <div class="qr">
+        <div class="t">掃碼報名</div>
+        <img src="qr.svg" alt="線上報名 QR Code">
+        <div class="s">手機相機對準即可<br>開啟報名頁</div>
+      </div>
+    </div>
+
+    <div class="fee">
+      <h2>材料費說明</h2>
+      <ul>
+        <li>每組長者與陪伴者共用一份材料（<b>免費</b>）</li>
+        <li>陪伴者滿 65 歲，一樣有一份免費課程材料</li>
+        <li>陪伴者未滿 65 歲想獨立製作一份，需自費材料費</li>
+        <li>未符合資格想參加的住戶，自費材料費一樣可以參與</li>
+        <li>預估材料費 <b>$100</b>（多退少補）</li>
+      </ul>
+      <div class="tea">☕ 下午茶點心，陪伴者無需另行付費喔！</div>
+    </div>
+  </section>
+
+  <div class="foot">歡迎大家帶著長輩踴躍參與 😊❤️</div>
+</div>
+
+</body>
+</html>
