@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>聖誕愛宴餐會 宣傳DM</title>
+<style>
+  @page{size:A4 portrait;margin:0}
+  :root{
+    --red:#b8292f; --red-d:#7e1a1f; --green:#2f6b3a; --green-d:#1f4a28; --gold:#c9962b;
+    --cream:#fffaf2; --text:#2b2b2b; --muted:#5f5a55; --soft:#fdf0ef; --soft-g:#edf5ee;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{background:#ece6dc;color:var(--text);
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+    -webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .toolbar{text-align:center;padding:14px 16px}
+  .toolbar button{font-size:18px;padding:10px 26px;border:0;border-radius:10px;
+    background:var(--red);color:#fff;cursor:pointer;font-family:inherit}
+  .toolbar p{margin:8px 0 0;color:var(--muted);font-size:14px}
+
+  .sheet{width:210mm;height:297mm;margin:0 auto 24px;background:var(--cream);
+    position:relative;overflow:hidden;display:flex;flex-direction:column;
+    box-shadow:0 4px 20px rgba(0,0,0,.15)}
+  .hero{background:radial-gradient(circle at 20% 15%,#cf3a40 0%,var(--red) 40%,var(--red-d) 100%);
+    color:#fff;text-align:center;padding:11mm 14mm 10mm;position:relative;flex:none}
+  .hero .snow{position:absolute;inset:0;pointer-events:none;
+    background-image:radial-gradient(rgba(255,255,255,.55) 1.2px,transparent 1.6px),
+                     radial-gradient(rgba(255,255,255,.35) 1px,transparent 1.4px);
+    background-size:14mm 14mm,9mm 9mm;background-position:0 0,4mm 6mm}
+  .hero > *{position:relative}
+  .hero .deco{font-size:32pt;margin-bottom:1.5mm}
+  .hero .tag{display:inline-block;border:1.5px solid rgba(255,255,255,.75);border-radius:30px;
+    padding:1mm 7mm;font-size:15pt;letter-spacing:3px}
+  .hero h1{margin:3.5mm 0 1.5mm;font-size:54pt;letter-spacing:8px;line-height:1.15}
+  .hero .sub{font-size:20pt;letter-spacing:2px}
+  .ribbon{flex:none;height:3.5mm;background:repeating-linear-gradient(135deg,var(--green) 0 6mm,#fff 6mm 8mm,var(--gold) 8mm 10mm,#fff 10mm 12mm)}
+
+  .body{flex:1;padding:8mm 13mm 0;display:flex;flex-direction:column;gap:5.5mm;justify-content:space-between}
+  .row{display:flex;gap:6mm;align-items:stretch}
+  .info{flex:1;display:flex;flex-direction:column;gap:4.5mm;justify-content:center}
+  .item{display:flex;gap:4mm;align-items:baseline}
+  .item .k{flex:none;background:var(--green);color:#fff;border-radius:2mm;
+    padding:.8mm 3mm;font-size:14pt;font-weight:700;letter-spacing:1px}
+  .item .v{font-size:19pt;font-weight:700;line-height:1.35}
+  .item .v small{display:block;font-size:13.5pt;font-weight:400;color:var(--muted)}
+  .item .v em{font-style:normal;color:var(--red)}
+
+  .qr{flex:none;width:60mm;border:2.5px dashed var(--red);border-radius:5mm;background:#fff;
+    padding:3.5mm;text-align:center;display:flex;flex-direction:column;align-items:center}
+  .qr .t{font-size:18pt;font-weight:700;color:var(--red-d);letter-spacing:2px}
+  .qr img{width:46mm;height:46mm;display:block;margin:2mm 0}
+  .qr .s{font-size:12pt;color:var(--muted);line-height:1.4}
+
+  .intro{background:#fff;border-radius:4mm;padding:4.5mm 6mm;font-size:14.5pt;line-height:1.6;
+    border-left:2mm solid var(--gold)}
+  .boxes{display:flex;gap:5mm}
+  .box{flex:1;border-radius:4mm;padding:5mm 5.5mm}
+  .box.g{background:var(--soft-g)}
+  .box.r{background:var(--soft)}
+  .box h2{margin:0 0 2mm;font-size:17pt}
+  .box.g h2{color:var(--green-d)}
+  .box.r h2{color:var(--red-d)}
+  .box ol{margin:0;padding-left:6mm;font-size:13.5pt;line-height:1.55}
+  .box li{margin:1mm 0}
+  .box b{color:var(--red)}
+
+  .foot{flex:none;text-align:center;padding:5mm 14mm 8mm;font-size:20pt;font-weight:700;color:var(--red-d)}
+
+  @media print{
+    body{background:none}
+    .toolbar{display:none}
+    .sheet{margin:0;box-shadow:none}
+  }
+  @media screen and (max-width:820px){
+    .sheet{zoom:calc(100vw / 820px)}
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <button onclick="window.print()">🖨️ 列印 / 存成 PDF</button>
+  <p>列印時紙張選 A4、邊界選「無」，並勾選「背景圖形」</p>
+</div>
+
+<div class="sheet">
+  <section class="hero">
+    <div class="snow"></div>
+    <div class="deco">🎄🎅🎁</div>
+    <div class="tag">115 年</div>
+    <h1>聖誕愛宴餐會</h1>
+    <div class="sub">與聖誕老公公一起過佳節 ✨</div>
+  </section>
+  <div class="ribbon"></div>
+
+  <section class="body">
+    <div class="row">
+      <div class="info">
+        <div class="item"><span class="k">時間</span>
+          <span class="v">12/19（六）<br>下午 2:00 – 4:00</span></div>
+        <div class="item"><span class="k">地點</span>
+          <span class="v">社區花園廣場<small>遇雨則改至 3 樓公設</small></span></div>
+        <div class="item"><span class="k">名額</span>
+          <span class="v">總人數 <em>50</em> 人<small>每戶限報名 2 位，額滿為止</small></span></div>
+        <div class="item"><span class="k">報名</span>
+          <span class="v">掃描右方 QR Code 線上報名<small>或至櫃台填寫紙本報名</small></span></div>
+      </div>
+
+      <div class="qr">
+        <div class="t">掃碼報名</div>
+        <img src="qr.svg" alt="線上報名 QR Code">
+        <div class="s">手機相機對準即可<br>開啟報名頁</div>
+      </div>
+    </div>
+
+    <div class="intro">
+      🍡 豐盛美食、歡樂同樂！提供<b>聖誕小禮物</b>，並安排<b>手作課程</b>與<b>一人一道佳餚</b>愛宴餐會，與聖誕老公公一起過佳節，歡迎大家一起來同樂！
+    </div>
+
+    <div class="boxes">
+      <div class="box g">
+        <h2>🍱 鄰居美食派對</h2>
+        <ol>
+          <li>凡參加報名的住戶，需自己準備<b>一道佳餚</b>：炸雞、Pizza、飲料、自製拿手菜、零食餅乾皆可。</li>
+          <li>每戶限報名 2 位，參加總人數為 50 人。</li>
+        </ol>
+      </div>
+      <div class="box r">
+        <h2>🤝 熱情參與、隨喜贊助</h2>
+        <ol>
+          <li>本次餐會由住戶共同自行舉辦，誠摯邀請大家一起支持。</li>
+          <li>「聖誕小禮物」歡迎住戶<b>熱情贊助</b>經費，做為孩子的聖誕小禮物！</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <div class="foot">期待與大家一同歡聚同樂 🎅✨</div>
+</div>
+
+</body>
+</html>
