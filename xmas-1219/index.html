@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>聖誕愛宴餐會 12/19 活動報名</title>
+<style>
+  :root{
+    --red:#b8292f; --red-d:#8c1d22; --green:#2f6b3a; --gold:#c9962b;
+    --bg:#fbf6ee; --card:#fff; --text:#2b2b2b; --muted:#666; --line:#e6dccb;
+    --soft:#fdf0ef; --soft-g:#edf5ee;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+    font-size:19px;line-height:1.7}
+  .wrap{max-width:640px;margin:0 auto;padding:16px}
+  header{background:linear-gradient(135deg,var(--red),var(--red-d));color:#fff;
+    border-radius:16px;padding:24px 20px;text-align:center;position:relative;overflow:hidden}
+  header .tag{display:inline-block;background:rgba(255,255,255,.18);border-radius:20px;
+    padding:2px 14px;font-size:16px;margin-bottom:8px}
+  header h1{margin:0 0 6px;font-size:30px;letter-spacing:2px}
+  header p{margin:0;opacity:.95}
+  .emoji{font-size:40px}
+  .card{background:var(--card);border-radius:16px;padding:20px;margin-top:16px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06)}
+  .card h2{margin:0 0 12px;font-size:22px;color:var(--red-d);
+    border-left:5px solid var(--green);padding-left:10px}
+  .info dt{font-weight:700;color:var(--green);margin-top:10px}
+  .info dd{margin:2px 0 0}
+  .info dd small{color:var(--muted);font-size:16px}
+  .badge{display:inline-block;background:var(--soft);color:var(--red);
+    border-radius:8px;padding:2px 10px;font-weight:700}
+  ol.rules{margin:0;padding-left:24px}
+  ol.rules li{margin:6px 0}
+  .box{border-radius:10px;padding:12px 14px;margin-top:12px}
+  .box.g{background:var(--soft-g)}
+  .box h3{margin:0 0 4px;font-size:19px;color:var(--green)}
+  label.f{display:block;font-weight:700;margin:16px 0 6px}
+  .hint{font-weight:400;color:var(--muted);font-size:16px}
+  .req{color:var(--red)}
+  input[type=text],input[type=tel],textarea{width:100%;font-size:20px;padding:12px 14px;
+    border:2px solid var(--line);border-radius:10px;font-family:inherit}
+  input:focus,textarea:focus{outline:none;border-color:var(--green)}
+  .opt{display:flex;align-items:center;gap:10px;padding:12px 14px;margin:8px 0;
+    border:2px solid var(--line);border-radius:10px;cursor:pointer}
+  .opt input{width:24px;height:24px;flex:none;accent-color:var(--green)}
+  .opt:has(input:checked){border-color:var(--green);background:var(--soft-g)}
+  button{width:100%;margin-top:22px;padding:16px;font-size:22px;font-weight:700;
+    color:#fff;background:var(--red);border:0;border-radius:12px;cursor:pointer}
+  button:disabled{opacity:.6;cursor:wait}
+  .err{color:var(--red);font-size:16px;margin-top:4px;display:none}
+  .done{text-align:center;display:none}
+  .done .emoji{font-size:64px}
+  #person2Box{display:none}
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;
+    align-items:center;justify-content:center;padding:16px;z-index:10}
+  .modal.show{display:flex}
+  .modal .mbox{background:#fff;border-radius:16px;padding:28px 22px;max-width:420px;width:100%;
+    text-align:center;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+  .modal .emoji{font-size:64px}
+  .modal h3{margin:4px 0 10px;font-size:26px;color:var(--red-d)}
+  .modal button{background:var(--green);margin-top:18px}
+  footer{text-align:center;color:var(--muted);font-size:15px;margin:20px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="emoji">🎄🎅🎁</div>
+    <div class="tag">115 年</div>
+    <h1>聖誕愛宴餐會</h1>
+    <p>與聖誕老公公一起過佳節 ✨</p>
+  </header>
+
+  <section class="card">
+    <h2>活動資訊</h2>
+    <dl class="info">
+      <dt>📅 活動時間</dt>
+      <dd>12 月 19 日（六）下午 2:00 – 4:00</dd>
+      <dt>📍 活動地點</dt>
+      <dd>社區花園廣場<br><small>遇雨則改至 3 樓公設</small></dd>
+      <dt>👥 名額</dt>
+      <dd><span class="badge">總人數 50 人，每戶限報名 2 位</span></dd>
+      <dt>📝 報名方式</dt>
+      <dd>本頁線上報名，或至櫃台填寫紙本報名</dd>
+    </dl>
+  </section>
+
+  <section class="card">
+    <h2>活動內容</h2>
+    <p style="margin:0">🍡 豐盛美食、歡樂同樂！提供聖誕小禮物，並安排手作課程與一人一道佳餚愛宴餐會，與聖誕老公公一起過佳節，歡迎大家一起來同樂！</p>
+
+    <div class="box g">
+      <h3>🍱 鄰居美食派對</h3>
+      <ol class="rules">
+        <li>凡參加報名的住戶，需自己準備<b>一道佳餚</b>：炸雞、Pizza、飲料、自製拿手菜、零食餅乾皆可。</li>
+        <li>每戶限報名 2 位，參加總人數為 50 人。</li>
+      </ol>
+    </div>
+
+    <div class="box" style="background:var(--soft)">
+      <h3 style="color:var(--red-d)">🤝 熱情參與、隨喜贊助</h3>
+      <ol class="rules">
+        <li>本次聖誕愛宴餐會由住戶共同自行舉辦，誠摯邀請大家一起支持。</li>
+        <li>活動之「聖誕小禮物」，歡迎住戶「熱情贊助」經費，做為孩子的聖誕小禮物！</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="card" id="formCard">
+    <h2>我要報名</h2>
+    <form id="signupForm" novalidate>
+      <label class="f" for="unit">戶號 <span class="req">*</span> <span class="hint">（例：A棟 5F-2）</span></label>
+      <input type="text" id="unit">
+      <div class="err" id="errUnit">請填寫戶號</div>
+
+      <label class="f" for="name">報名者姓名 <span class="req">*</span></label>
+      <input type="text" id="name" autocomplete="name">
+      <div class="err" id="errName">請填寫姓名</div>
+
+      <label class="f" for="phone">聯絡電話 <span class="req">*</span></label>
+      <input type="tel" id="phone" inputmode="tel" placeholder="例：0912345678">
+      <div class="err" id="errPhone">請填寫正確的電話號碼</div>
+
+      <label class="f">報名人數 <span class="req">*</span> <span class="hint">（每戶限 2 位）</span></label>
+      <label class="opt"><input type="radio" name="count" value="1位" checked>1 位</label>
+      <label class="opt"><input type="radio" name="count" value="2位">2 位</label>
+
+      <div id="person2Box">
+        <label class="f" for="name2">第 2 位參加者姓名 <span class="req">*</span></label>
+        <input type="text" id="name2">
+        <div class="err" id="errName2">請填寫第 2 位參加者姓名</div>
+      </div>
+
+      <label class="f" for="dish">預計準備的佳餚 <span class="req">*</span> <span class="hint">（例：炸雞、水果、自製滷味）</span></label>
+      <input type="text" id="dish">
+      <div class="err" id="errDish">請填寫預計準備的佳餚</div>
+
+      <label class="f">是否願意隨喜贊助聖誕小禮物經費？</label>
+      <label class="opt"><input type="radio" name="sponsor" value="願意贊助（請工作人員與我聯繫）">願意贊助（請工作人員與我聯繫）</label>
+      <label class="opt"><input type="radio" name="sponsor" value="暫不贊助" checked>暫不贊助</label>
+
+      <label class="f" for="note">備註</label>
+      <textarea id="note" rows="3"></textarea>
+
+      <button type="submit" id="submitBtn">送出報名</button>
+    </form>
+  </section>
+
+  <section class="card done" id="doneCard">
+    <div class="emoji">🎄</div>
+    <h2 style="border:0;padding:0">報名已送出！</h2>
+    <p>謝謝您的報名，名額有限，工作人員將與您電話確認。<br>12/19 下午 2:00，社區花園廣場見！</p>
+  </section>
+
+  <footer>期待與大家一同歡聚同樂 🎅✨<br>如有疑問請洽櫃台</footer>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="mbox">
+    <div class="emoji">🎄</div>
+    <h3 id="modalTitle">報名已送出！</h3>
+    <p>謝謝您的報名，名額有限，工作人員將與您電話確認。<br>別忘了準備一道佳餚喔！<br>12/19 下午 2:00，社區花園廣場見！</p>
+    <button type="button" id="modalOk">好的</button>
+  </div>
+</div>
+
+<!-- 用於接收 Google Form 回應，避免頁面跳轉 -->
+<iframe name="gf_sink" id="gf_sink" style="display:none"></iframe>
+
+<script>
+/* ===== Google Form 設定（請替換成你的表單資訊）===== */
+const GOOGLE_FORM = {
+  formId: "YOUR_FORM_ID",
+  entries: {
+    unit:    "entry.1111111111",
+    name:    "entry.2222222222",
+    phone:   "entry.3333333333",
+    count:   "entry.4444444444",
+    name2:   "entry.5555555555",
+    dish:    "entry.6666666666",
+    sponsor: "entry.7777777777",
+    note:    "entry.8888888888"
+  }
+};
+/* ================================================== */
+
+const $ = id => document.getElementById(id);
+const val = n => (document.querySelector(`input[name="${n}"]:checked`)||{}).value || "";
+
+document.querySelectorAll('input[name="count"]').forEach(r =>
+  r.addEventListener('change', () => {
+    $('person2Box').style.display = val('count') === '2位' ? 'block' : 'none';
+  })
+);
+
+$('signupForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const two = val('count') === '2位';
+  const data = {
+    unit: $('unit').value.trim(),
+    name: $('name').value.trim(),
+    phone: $('phone').value.trim(),
+    count: val('count'),
+    name2: two ? $('name2').value.trim() : "",
+    dish: $('dish').value.trim(),
+    sponsor: val('sponsor'),
+    note: $('note').value.trim()
+  };
+
+  let ok = true;
+  const show = (id, bad) => { $(id).style.display = bad ? 'block' : 'none'; if (bad) ok = false; };
+  show('errUnit', !data.unit);
+  show('errName', !data.name);
+  show('errPhone', !/^[0-9\-\s()+]{8,15}$/.test(data.phone));
+  show('errName2', two && !data.name2);
+  show('errDish', !data.dish);
+  if (!ok) return;
+
+  $('submitBtn').disabled = true;
+  $('submitBtn').textContent = '送出中…';
+
+  // 以隱藏表單 POST 到 Google Form（不受 CORS 限制）
+  const f = document.createElement('form');
+  f.method = 'POST';
+  f.target = 'gf_sink';
+  f.action = `https://docs.google.com/forms/d/e/${GOOGLE_FORM.formId}/formResponse`;
+  for (const k in GOOGLE_FORM.entries) {
+    const i = document.createElement('input');
+    i.type = 'hidden';
+    i.name = GOOGLE_FORM.entries[k];
+    i.value = data[k];
+    f.appendChild(i);
+  }
+  document.body.appendChild(f);
+  f.submit();
+
+  setTimeout(() => {
+    $('formCard').style.display = 'none';
+    $('doneCard').style.display = 'block';
+    $('modal').classList.add('show');
+    $('modalOk').focus();
+  }, 800);
+});
+
+$('modalOk').addEventListener('click', () => {
+  $('modal').classList.remove('show');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+</script>
+</body>
+</html>
