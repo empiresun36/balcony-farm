@@ -24,22 +24,22 @@
     position:relative;overflow:hidden;display:flex;flex-direction:column;
     box-shadow:0 4px 20px rgba(0,0,0,.15)}
   .hero{background:radial-gradient(circle at 20% 15%,#cf3a40 0%,var(--red) 40%,var(--red-d) 100%);
-    color:#fff;text-align:center;padding:11mm 14mm 10mm;position:relative;flex:none}
+    color:#fff;text-align:center;padding:8mm 14mm 7mm;position:relative;flex:none}
   .hero .snow{position:absolute;inset:0;pointer-events:none;
     background-image:radial-gradient(rgba(255,255,255,.55) 1.2px,transparent 1.6px),
                      radial-gradient(rgba(255,255,255,.35) 1px,transparent 1.4px);
     background-size:14mm 14mm,9mm 9mm;background-position:0 0,4mm 6mm}
   .hero > *{position:relative}
-  .hero .deco{font-size:32pt;margin-bottom:1.5mm}
+  .hero .deco{font-size:28pt;margin-bottom:1mm}
   .hero .tag{display:inline-block;border:1.5px solid rgba(255,255,255,.75);border-radius:30px;
     padding:1mm 7mm;font-size:15pt;letter-spacing:3px}
-  .hero h1{margin:3.5mm 0 1.5mm;font-size:54pt;letter-spacing:8px;line-height:1.15}
+  .hero h1{margin:3mm 0 1mm;font-size:52pt;letter-spacing:8px;line-height:1.15}
   .hero .sub{font-size:20pt;letter-spacing:2px}
   .ribbon{flex:none;height:3.5mm;background:repeating-linear-gradient(135deg,var(--green) 0 6mm,#fff 6mm 8mm,var(--gold) 8mm 10mm,#fff 10mm 12mm)}
 
-  .body{flex:1;padding:8mm 13mm 0;display:flex;flex-direction:column;gap:4.5mm;justify-content:space-between}
+  .body{flex:1;padding:6mm 13mm 0;display:flex;flex-direction:column;gap:4.5mm;justify-content:space-between}
   .row{display:flex;gap:6mm;align-items:stretch}
-  .info{flex:1;display:flex;flex-direction:column;gap:4.5mm;justify-content:center}
+  .info{flex:1;display:flex;flex-direction:column;gap:3.5mm;justify-content:center}
   .item{display:flex;gap:4mm;align-items:baseline}
   .item .k{flex:none;background:var(--green);color:#fff;border-radius:2mm;
     padding:.8mm 3mm;font-size:14pt;font-weight:700;letter-spacing:1px}
@@ -50,24 +50,24 @@
   .qr{flex:none;width:60mm;border:2.5px dashed var(--red);border-radius:5mm;background:#fff;
     padding:3.5mm;text-align:center;display:flex;flex-direction:column;align-items:center}
   .qr .t{font-size:18pt;font-weight:700;color:var(--red-d);letter-spacing:2px}
-  .qr img{width:46mm;height:46mm;display:block;margin:2mm 0}
+  .qr img{width:43mm;height:43mm;display:block;margin:2mm 0}
   .qr .url{margin-top:1.5mm;font-size:13pt;font-weight:700;color:var(--green-d);letter-spacing:.5px}
   .qr .s{font-size:12pt;color:var(--muted);line-height:1.4}
 
-  .intro{background:#fff;border-radius:4mm;padding:4.5mm 6mm;font-size:14.5pt;line-height:1.6;
+  .intro{background:#fff;border-radius:4mm;padding:3.5mm 6mm;font-size:14pt;line-height:1.6;
     border-left:2mm solid var(--gold)}
   .boxes{display:flex;gap:5mm}
-  .box{flex:1;border-radius:4mm;padding:5mm 5.5mm}
+  .box{flex:1;border-radius:4mm;padding:4mm 5mm}
   .box.g{background:var(--soft-g)}
   .box.r{background:var(--soft)}
   .box h2{margin:0 0 2mm;font-size:17pt}
   .box.g h2{color:var(--green-d)}
   .box.r h2{color:var(--red-d)}
-  .box ol{margin:0;padding-left:6mm;font-size:13.5pt;line-height:1.55}
+  .box ol{margin:0;padding-left:6mm;font-size:13pt;line-height:1.5}
   .box li{margin:1mm 0}
   .box b{color:var(--red)}
 
-  .foot{flex:none;text-align:center;padding:5mm 14mm 8mm;font-size:20pt;font-weight:700;color:var(--red-d)}
+  .foot{flex:none;text-align:center;padding:4mm 14mm 7mm;font-size:19pt;font-weight:700;color:var(--red-d)}
 
   @media print{
     body{background:none}
@@ -104,7 +104,7 @@
         <div class="item"><span class="k">地點</span>
           <span class="v">社區花園廣場<small>遇雨則改至 3 樓公設</small></span></div>
         <div class="item"><span class="k">名額</span>
-          <span class="v">總人數 <em>50</em> 人<small>每戶限報名 2 位，額滿為止</small></span></div>
+          <span class="v">總人數 <em>50</em> 人<small>每戶大人限 2 位，額滿為止</small></span></div>
         <div class="item"><span class="k">報名</span>
           <span class="v">掃描右方 QR Code 線上報名<small>或至櫃台填寫紙本報名</small></span></div>
       </div>
@@ -125,8 +125,9 @@
       <div class="box g">
         <h2>🍱 鄰居美食派對</h2>
         <ol>
-          <li>凡參加報名的住戶，需自己準備<b>一道佳餚</b>：炸雞、Pizza、飲料、自製拿手菜、零食餅乾皆可。</li>
-          <li>每戶限報名 2 位，參加總人數為 50 人。</li>
+          <li>需自己準備<b>一道佳餚</b>：炸雞、Pizza、飲料、自製拿手菜、零食餅乾皆可。<b>報名 1 人帶 1 份，2 人帶 2 份。</b></li>
+          <li>以「戶」為單位，<b>每戶最多 2 位大人</b>，總人數 50 人。</li>
+          <li>小孩報名請在備註留言（例：10 歲、8 歲各 1 名）。</li>
         </ol>
       </div>
       <div class="box r">

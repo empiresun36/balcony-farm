@@ -81,7 +81,7 @@
       <dt>📍 活動地點</dt>
       <dd>社區花園廣場<br><small>遇雨則改至 3 樓公設</small></dd>
       <dt>👥 名額</dt>
-      <dd><span class="badge">總人數 50 人，每戶限報名 2 位</span></dd>
+      <dd><span class="badge">總人數 50 人，每戶大人限 2 位</span></dd>
       <dt>📝 報名方式</dt>
       <dd>本頁線上報名，或至櫃台填寫紙本報名</dd>
     </dl>
@@ -94,8 +94,9 @@
     <div class="box g">
       <h3>🍱 鄰居美食派對</h3>
       <ol class="rules">
-        <li>凡參加報名的住戶，需自己準備<b>一道佳餚</b>：炸雞、Pizza、飲料、自製拿手菜、零食餅乾皆可。</li>
-        <li>每戶限報名 2 位，參加總人數為 50 人。</li>
+        <li>凡參加報名的住戶，需自己準備<b>一道佳餚</b>：炸雞、Pizza、飲料、自製拿手菜、零食餅乾皆可。<br><b>報名 1 人帶 1 份佳餚，報名 2 人就帶 2 份。</b></li>
+        <li>以「戶」為報名單位，<b>每戶最多 2 位大人</b>，確保名額能分散給更多家庭。參加總人數為 50 人。</li>
+        <li>如有小孩要報名，請在備註留言（例：10 歲、8 歲各 1 名）。</li>
       </ol>
     </div>
 
@@ -123,11 +124,11 @@
       <input type="tel" id="phone" inputmode="tel" placeholder="例：0912345678">
       <div class="err" id="errPhone">請填寫正確的電話號碼</div>
 
-      <label class="f">報名人數 <span class="req">*</span> <span class="hint">（每戶限 2 位）</span></label>
-      <label class="opt"><input type="radio" name="count" value="1位" checked>1 位</label>
-      <label class="opt"><input type="radio" name="count" value="2位">2 位</label>
+      <label class="f">大人人數 <span class="req">*</span> <span class="hint">（每戶最多 2 位大人）</span></label>
+      <label class="opt"><input type="radio" name="count" value="1位" checked>1 位大人（帶 1 份佳餚）</label>
+      <label class="opt"><input type="radio" name="count" value="2位">2 位大人（帶 2 份佳餚）</label>
 
-      <label class="f" for="dish">預計準備的佳餚 <span class="req">*</span> <span class="hint">（例：炸雞、水果、自製滷味）</span></label>
+      <label class="f" for="dish">預計準備的佳餚 <span class="req">*</span> <span class="hint">（2 位請寫 2 份，例：炸雞、水果）</span></label>
       <input type="text" id="dish">
       <div class="err" id="errDish">請填寫預計準備的佳餚</div>
 
@@ -135,8 +136,8 @@
       <label class="opt"><input type="radio" name="sponsor" value="願意贊助（請工作人員與我聯繫）">願意贊助（請工作人員與我聯繫）</label>
       <label class="opt"><input type="radio" name="sponsor" value="暫不贊助" checked>暫不贊助</label>
 
-      <label class="f" for="note">備註</label>
-      <textarea id="note" rows="3"></textarea>
+      <label class="f" for="note">備註 <span class="hint">（如有小孩要報名，請在此留言）</span></label>
+      <textarea id="note" rows="3" placeholder="例：小孩 10 歲、8 歲各 1 名"></textarea>
 
       <button type="submit" id="submitBtn">送出報名</button>
     </form>
@@ -155,7 +156,7 @@
   <div class="mbox">
     <div class="emoji">🎄</div>
     <h3 id="modalTitle">報名已送出！</h3>
-    <p>謝謝您的報名，名額有限，工作人員將與您電話確認。<br>別忘了準備一道佳餚喔！<br>12/19 下午 2:00，社區花園廣場見！</p>
+    <p>謝謝您的報名，名額有限，工作人員將與您電話確認。<br>別忘了每位大人準備一道佳餚喔！<br>12/19 下午 2:00，社區花園廣場見！</p>
     <button type="button" id="modalOk">好的</button>
   </div>
 </div>
